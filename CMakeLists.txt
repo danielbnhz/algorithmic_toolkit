@@ -9,4 +9,6 @@ add_executable(algorithmic_toolkit
         implementations/cpp/binary-search/binary_search.cpp
         implementations/cpp/sorting/quicksort.cpp
         implementations/cpp/utilities/input_utils.cpp
-        implementations/cpp/utilities/input_utils.h)
+        implementations/cpp/utilities/input_utils.h
+        implementations/cpp/graphs/bfs.cpp
+        implementations/cpp/graphs/bfs.h)

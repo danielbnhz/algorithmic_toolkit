@@ -7,6 +7,8 @@
 #include <system_error>
 #include <exception>
 #include "utilities/input_utils.h"
+#include "graphs/bfs.h"
+
 // --------------------------------------------------
 // Algorithm module interface
 // --------------------------------------------------
@@ -50,11 +52,17 @@ const std::vector<Algorithm> algorithms =
         "Finds a target in a sorted array by repeatedly halving the search range.",
         run_binary_search
     },
-{
+    {
         3,
         "Quicksort",
         "Sorts an array through recursive pivot-based partitioning.",
         run_quicksort
+    },
+    {
+        4,
+        "Breadth-First Search",
+        "Explores a graph level by level using a queue.",
+        run_bfs
     }
 };
 
