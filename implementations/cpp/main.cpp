@@ -8,6 +8,8 @@
 #include <exception>
 #include "utilities/input_utils.h"
 #include "graphs/bfs.h"
+#include "graphs/dfs.h"
+
 
 // --------------------------------------------------
 // Algorithm module interface
@@ -63,6 +65,12 @@ const std::vector<Algorithm> algorithms =
         "Breadth-First Search",
         "Explores a graph level by level using a queue.",
         run_bfs
+    },
+{
+    5,
+    "Depth-First Search",
+    "Explores a graph by following paths as deeply as possible before backtracking.",
+    run_dfs
     }
 };
 

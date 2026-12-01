@@ -11,4 +11,6 @@ add_executable(algorithmic_toolkit
         implementations/cpp/utilities/input_utils.cpp
         implementations/cpp/utilities/input_utils.h
         implementations/cpp/graphs/bfs.cpp
-        implementations/cpp/graphs/bfs.h)
+        implementations/cpp/graphs/bfs.h
+        implementations/cpp/graphs/dfs.cpp
+        implementations/cpp/graphs/dfs.h)
