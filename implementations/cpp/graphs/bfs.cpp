@@ -5,7 +5,7 @@
 #include <queue>
 #include <stdexcept>
 #include <string>
-
+#include "../utilities/input_utils.h"
 
 // --------------------------------------------------
 // Resource limits
@@ -47,9 +47,11 @@ void run_bfs(std::istream& input, std::ostream& output)
     int vertex_count{};
     int edge_count{};
 
-    output << "Number of vertices: ";
-
-    if (!(input >> vertex_count) ||
+    if (!read_integer(
+        input,
+        output,
+        "Number of vertices: ",
+        vertex_count) ||
         vertex_count <= 0 ||
         vertex_count > MAX_VERTICES)
     {
@@ -57,10 +59,11 @@ void run_bfs(std::istream& input, std::ostream& output)
             "Vertex count must be between 1 and 625."
         );
     }
-
-    output << "Number of edges: ";
-
-    if (!(input >> edge_count) ||
+    if (!read_integer(
+        input,
+        output,
+        "Number of edges: ",
+        edge_count) ||
         edge_count < 0 ||
         edge_count > MAX_EDGES)
     {
@@ -72,14 +75,27 @@ void run_bfs(std::istream& input, std::ostream& output)
     // Build adjacency list.
     std::vector<std::vector<int>> graph(vertex_count);
 
-    output << "Enter each edge as: from to\n";
-
     for (int i = 0; i < edge_count; ++i)
     {
         int from{};
         int to{};
 
-        if (!(input >> from >> to))
+        if (!read_integer(
+            input,
+            output,
+            "Edge " + std::to_string(i + 1) + " - from: ",
+            from))
+        {
+            throw std::invalid_argument(
+                "Invalid edge input."
+            );
+        }
+
+        if (!read_integer(
+            input,
+            output,
+            "Edge " + std::to_string(i + 1) + " - to: ",
+            to))
         {
             throw std::invalid_argument(
                 "Invalid edge input."
@@ -100,9 +116,11 @@ void run_bfs(std::istream& input, std::ostream& output)
 
     int start{};
 
-    output << "Starting vertex: ";
-
-    if (!(input >> start))
+    if (!read_integer(
+        input,
+        output,
+        "Starting vertex: ",
+        start))
     {
         throw std::invalid_argument(
             "Invalid starting vertex."
@@ -115,7 +133,6 @@ void run_bfs(std::istream& input, std::ostream& output)
             "Starting vertex is outside the graph."
         );
     }
-
     // --------------------------------------------------
     // Display graph
     // --------------------------------------------------
