@@ -9,7 +9,7 @@
 #include "utilities/input_utils.h"
 #include "graphs/bfs.h"
 #include "graphs/dfs.h"
-
+#include "search/kmp/kmp.h"
 #include "graphs/dijkstra.h"
 // --------------------------------------------------
 // Algorithm module interface
@@ -77,6 +77,12 @@ const std::vector<Algorithm> algorithms =
     "Dijkstra's Algorithm",
     "Finds shortest paths through a weighted graph using nonnegative edge weights.",
     run_dijkstra
+    },
+{
+    7,
+    "Knuth-Morris-Pratt (KMP)",
+    "Finds pattern occurrences in text using prefix-suffix information.",
+    run_kmp
     }
 };
 

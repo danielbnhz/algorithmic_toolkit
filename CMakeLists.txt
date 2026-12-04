@@ -15,4 +15,7 @@ add_executable(algorithmic_toolkit
         implementations/cpp/graphs/dfs.cpp
         implementations/cpp/graphs/dfs.h
         implementations/cpp/graphs/dijkstra.cpp
-        implementations/cpp/graphs/dijkstra.h)
+        implementations/cpp/graphs/dijkstra.h
+        implementations/cpp/search/kmp/kmp.cpp
+        implementations/cpp/search/kmp/kmp.h
+)
