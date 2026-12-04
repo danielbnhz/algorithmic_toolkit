@@ -10,7 +10,7 @@
 #include "graphs/bfs.h"
 #include "graphs/dfs.h"
 
-
+#include "graphs/dijkstra.h"
 // --------------------------------------------------
 // Algorithm module interface
 // --------------------------------------------------
@@ -71,6 +71,12 @@ const std::vector<Algorithm> algorithms =
     "Depth-First Search",
     "Explores a graph by following paths as deeply as possible before backtracking.",
     run_dfs
+    },
+{
+    6,
+    "Dijkstra's Algorithm",
+    "Finds shortest paths through a weighted graph using nonnegative edge weights.",
+    run_dijkstra
     }
 };
 
