@@ -11,6 +11,8 @@
 #include "graphs/dfs.h"
 #include "search/kmp/kmp.h"
 #include "graphs/dijkstra.h"
+
+#include "linkedlist/reversal.h"
 // --------------------------------------------------
 // Algorithm module interface
 // --------------------------------------------------
@@ -23,7 +25,7 @@
 //
 // Add new declarations as implementations are added.
 //
-
+void run_linked_list_reversal(std::istream& input, std::ostream& output);
 void run_sliding_window(std::istream& input, std::ostream& output);
 void run_binary_search(std::istream& input, std::ostream& output);
 void run_quicksort(std::istream& input, std::ostream& output);
@@ -83,6 +85,12 @@ const std::vector<Algorithm> algorithms =
     "Knuth-Morris-Pratt (KMP)",
     "Finds pattern occurrences in text using prefix-suffix information.",
     run_kmp
+    },
+{
+    8,
+    "Linked List Reversal",
+    "Reverses a singly linked list by manipulating node pointers.",
+    run_linked_list_reversal
     }
 };
 

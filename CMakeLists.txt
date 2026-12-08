@@ -18,4 +18,6 @@ add_executable(algorithmic_toolkit
         implementations/cpp/graphs/dijkstra.h
         implementations/cpp/search/kmp/kmp.cpp
         implementations/cpp/search/kmp/kmp.h
+        implementations/cpp/linkedlist/reversal.cpp
+        implementations/cpp/linkedlist/reversal.h
 )
